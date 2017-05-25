@@ -1,6 +1,6 @@
-#  Distributed Django WebApp on top of Citus Cluster
+# Distributed Django WebApp on top of Citus Cluster
 
-## In this post it thoughts will be shared on how to approach an able to scale solution while designing and implementing a Django application.
+_In this post it thoughts will be shared on how to approach an able to scale solution while designing and implementing a Django application._
  
 ## Why to go distributed
 Ok well it's a trend! Doing a quick search through the internet, one can find many advantages of distibuted databases, such as sharding, multiple points of failure, high availability horizontal scaling etc.
