@@ -22,3 +22,17 @@ In order to have our Django application run on top of single or clustered DB we 
 
 ## CitusData
 Citus Data scales out PostgreSQL, taking relational power further for real-time applications. The CitusDB database offers a unique combination of massive parallelism, real-time reads/writes, and rich PostgreSQL expressiveness including native support for JSON data.
+
+## Combining CitusData with our Django Application
+Given the fact that our Django Application will run with Postgres as a backend DB engine, we will try to achieve having a Citus Cluster under our Django Application instead of having a simple Postgres engine.
+
+And it's quite simple! We just point our Django application to talk to the master node of the Citus Cluster we have already set up.
+After that, having the Citus Cluster up and running you have a fully functional Django Application that configured to run with Postgres but actually having a whole cluster (big or single instance) handling its data.
+
+Consequently the Application will be agnostic of the DB layer. Even if you run a single instance Citus Cluster or million-instance cluster, your application will not know it and it's not something the application should care about. 
+
+## The result
+With the described approach you split the layers, and you can implement your application without caring if it could scale in the future, cause scaling is something the DB layer will handle. And having a top-tier software handling this stuff is a great advantage. Note that Citus is provides all the basic functionality for the free versions, and if in the future you need more you can just upgrade. Even if you never need to distribute your data, you will just have single instance cluster just like having a simple Postgres enigine. So why not to provide the potential to your application to go distributed, and decide later if you actually needed? 
+
+## Demo
+If you are interested in how you can implement this approach you can find a demo   
