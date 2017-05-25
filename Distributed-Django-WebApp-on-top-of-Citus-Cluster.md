@@ -1,5 +1,3 @@
-
-
 #  Distributed Django WebApp on top of Citus Cluster
 
 ## In this post it thoughts will be shared on how to approach an able to scale solution while designing and implementing a Django application.
@@ -35,4 +33,5 @@ Consequently the Application will be agnostic of the DB layer. Even if you run a
 With the described approach you split the layers, and you can implement your application without caring if it could scale in the future, cause scaling is something the DB layer will handle. And having a top-tier software handling this stuff is a great advantage. Note that Citus is provides all the basic functionality for the free versions, and if in the future you need more you can just upgrade. Even if you never need to distribute your data, you will just have single instance cluster just like having a simple Postgres enigine. So why not to provide the potential to your application to go distributed, and decide later if you actually needed? 
 
 ## Demo
-If you are interested in how you can implement this approach you can find a demo   
+If you are interested in how you can implement this approach you can find a [demo](https://github.com/ChrsMark/django_citus/), where you will find a Dockerized Django App design to run on top of Citus, as well as all the stuff needed to configure in order run the distributed app and experiment with it.
+Enjoy! 
