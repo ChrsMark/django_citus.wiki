@@ -3,7 +3,7 @@
 _In this post thoughts will be shared on how to approach an able to scale solution while designing and implementing a Django application._
  
 ## Why to go distributed
-Ok well it's a trend! Doing a quick search through the internet, one can find many advantages of distibuted databases, such as sharding, multiple points of failure, high availability horizontal scaling etc.
+Ok well it's a trend! Doing a quick search through the internet, one can find many advantages of distibuted databases, such as sharding, multiple points of failure, high availability, horizontal scaling etc.
 
 However there is something that may not have crossed our minds when we design and start implementing our application. Let's tell that now, you are not sure if you need any kind of data distribution so you don't even consider about designing a distributed solution or even you think about it you quickly abandon that thought cause you don't know if it would be really valuable in the feature.
 
