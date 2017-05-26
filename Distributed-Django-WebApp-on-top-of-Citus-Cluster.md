@@ -5,10 +5,10 @@ _In this post thoughts will be shared on how to approach an able to scale soluti
 ## Why to go distributed
 Ok well it's a trend! Doing a quick search through the internet, one can find many advantages of distibuted databases, such as sharding, multiple points of failure, high availability, horizontal scaling etc.
 
-However there is something that may not have crossed our minds when we design and start implementing our application. Let's tell that now, you are not sure if you need any kind of data distribution so you don't even consider about designing a distributed solution or even you think about it you quickly abandon that thought cause you don't know if it would be really valuable in the feature.
+However there is something that may not have crossed our minds when we design and start implementing our application. Let's say that now you are not sure if you need any kind of data distribution, so you don't even consider about designing a distributed solution or even you think about it you quickly abandon that thought cause you don't know if it would be really valuable for the future.
 
-This may be a nightmare in the feature were you will actually need to distribute your system/DB. Consider the data migrations, the redesign decisions that you will have to tackle.  
-So why not to just design in scale even though you don't want to implement in scale yet? 
+In fact this may be proved to be your bigest nightmare in the future were you will actually need to distribute your system/DB. Consider the data migrations, the redesign decisions that you will have to tackle.  
+> So why not to just design in scale even though you don't want to implement in scale yet? 
 Having designed your app with a potential of distributing is a great thought and decision you should take.
 
 ## How to design with distributed potentials
